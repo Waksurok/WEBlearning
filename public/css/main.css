@@ -1,3 +1,14 @@
 * {
   margin: 0px;  
 }
+body{
+    text-align: center;
+    font-size: 24px;
+}
+#_textBlock{
+    width: 300px;
+    height: 200px;
+    border-radius: 20px;
+    background-color: brown;
+    margin: 10px auto;
+}

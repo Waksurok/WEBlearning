@@ -11,6 +11,10 @@ app.get('/', (req,res) => {
 app.get('/about', (req,res) => {
     res.render('about')
 })
+app.get('/users/:username/:userID', (req,res) => {
+    let data = {username: req.params.username, userID:req.params.userID}
+    res.render('user', data)
+})
 
 const PORT = 3000
 const HOST = 'localhost'
