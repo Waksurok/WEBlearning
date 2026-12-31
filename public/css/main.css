@@ -4,6 +4,9 @@
 body{
     text-align: center;
     font-size: 24px;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
 }
 #_textBlock{
     width: 300px;
