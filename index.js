@@ -1,4 +1,5 @@
 const express = require('express')
+const fs = require('fs')
 
 const app = express()
 
@@ -15,6 +16,18 @@ app.get('/about', (req,res) => {
 app.get('/users/:username/:userID', (req,res) => {
     let data = {username: req.params.username, userID:req.params.userID}
     res.render('user', data)
+})
+app.get('/register', (req, res) => {
+    res.render('register')
+})
+app.get('/login', (req, res) => {
+    res.render('login')
+})
+app.post('/login', (req, res) => {
+    return res.redirect('/')
+})
+app.post('/register', (req, res) => {
+    return res.redirect('/')
 })
 app.post('/check-user', (req, res) => {
     let username = req.body.username
