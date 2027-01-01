@@ -39,6 +39,9 @@ app.post('/check-user', (req, res) => {
         return res.redirect('/users/' + username + '/1')
     }
 })
+app.use((req, res) => {
+    res.render('404', {url: req.originalUrl})
+})
 
 const PORT = 3000
 const HOST = 'localhost'
